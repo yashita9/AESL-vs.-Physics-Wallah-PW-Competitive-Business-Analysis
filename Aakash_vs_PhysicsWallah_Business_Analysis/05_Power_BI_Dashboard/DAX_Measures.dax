@@ -1,0 +1,65 @@
+// ============================================================================
+// Aakash (AESL) vs. Physics Wallah (PW) — Power BI DAX Measures
+// Paste these measures into a dedicated '_Measures' table in Power BI Desktop
+// ============================================================================
+
+// --- CORE FINANCIAL KPIs (Uses vw_financials_comparable or 01_financials_annual) ---
+Total Revenue (Cr) =
+SUM(vw_financials_comparable[revenue_cr])
+
+Total Expenses (Cr) =
+SUM(vw_financials_comparable[expenses_cr])
+
+Total EBITDA (Cr) =
+SUM(vw_financials_comparable[ebitda_cr])
+
+Total PAT (Cr) =
+SUM(vw_financials_comparable[pat_cr])
+
+EBITDA Margin % =
+DIVIDE([Total EBITDA (Cr)], [Total Revenue (Cr)], BLANK())
+
+PAT Margin % =
+DIVIDE([Total PAT (Cr)], [Total Revenue (Cr)], BLANK())
+
+Expense to Revenue % =
+DIVIDE([Total Expenses (Cr)], [Total Revenue (Cr)], BLANK())
+
+YoY Revenue Growth % =
+VAR CurrentYear = MAX(vw_financials_comparable[fiscal_year_num])
+VAR PrevYearRev =
+    CALCULATE(
+        [Total Revenue (Cr)],
+        FILTER(ALL(vw_financials_comparable[fiscal_year_num]), vw_financials_comparable[fiscal_year_num] = CurrentYear - 1)
+    )
+RETURN
+    DIVIDE([Total Revenue (Cr)] - PrevYearRev, PrevYearRev, BLANK())
+
+// --- COMPANY-SPECIFIC FY26 KPI CARDS ---
+PW FY26 Revenue (Cr) =
+CALCULATE([Total Revenue (Cr)], vw_financials_comparable[company_code] = "PW", vw_financials_comparable[fiscal_year] = "FY2026")
+
+AESL FY26 Revenue (Cr) =
+CALCULATE([Total Revenue (Cr)], vw_financials_comparable[company_code] = "AESL", vw_financials_comparable[fiscal_year] = "FY2026")
+
+PW 4Y Revenue CAGR % =
+VAR Rev22 = CALCULATE([Total Revenue (Cr)], vw_financials_comparable[company_code] = "PW", vw_financials_comparable[fiscal_year] = "FY2022")
+VAR Rev26 = [PW FY26 Revenue (Cr)]
+RETURN
+    POWER(DIVIDE(Rev26, Rev22), 0.25) - 1
+
+AESL 4Y Revenue CAGR % =
+VAR Rev22 = CALCULATE([Total Revenue (Cr)], vw_financials_comparable[company_code] = "AESL", vw_financials_comparable[fiscal_year] = "FY2022")
+VAR Rev26 = [AESL FY26 Revenue (Cr)]
+RETURN
+    POWER(DIVIDE(Rev26, Rev22), 0.25) - 1
+
+// --- COST STRUCTURE & OPERATIONS ---
+Employee Cost % of Revenue =
+DIVIDE(SUM(vw_cost_structure_ratios[employee_cost_cr]), SUM(vw_cost_structure_ratios[revenue_cr]), BLANK())
+
+PW Offline User Share % =
+DIVIDE(SUM(vw_pw_operational_growth[offline_enrolments_m]), SUM(vw_pw_operational_growth[total_paid_users_m]), BLANK())
+
+Pricing Multiple vs PW Base =
+DIVIDE(AVERAGE(vw_pricing_positioning[displayed_price_inr]), MINX(ALL(vw_pricing_positioning), vw_pricing_positioning[displayed_price_inr]), BLANK())

@@ -1,0 +1,29 @@
+﻿company,period,period_type,metric_name,metric_value,unit,source_id,metric_definition_and_caveat,source_confidence
+Physicswallah Limited,FY2023,FY,total_paid_users,1.76,million,PW_RHP,Unique online transacting users + offline student enrolments; company-defined aggregate,High
+Physicswallah Limited,FY2023,FY,unique_transacting_users_online,1.68,million,PW_RHP,"Unique paying online users, identified by unique mobile numbers",High
+Physicswallah Limited,FY2023,FY,offline_student_enrolments,0.08,million,PW_RHP,Includes students enrolled in prior years who remain enrolled; excludes specified short-term test series,High
+Physicswallah Limited,FY2023,FY-end,total_offline_centres,28.0,centres,PW_RHP,"Company plus subsidiaries, as at year end",High
+Physicswallah Limited,FY2023,FY-end,education_categories,6.0,categories,PW_RHP,Company-defined categories with collections above ₹10 Cr; not total number of course types,High
+Physicswallah Limited,FY2024,FY,total_paid_users,3.63,million,PW_RHP,Unique online transacting users + offline student enrolments,High
+Physicswallah Limited,FY2024,FY,unique_transacting_users_online,3.4,million,PW_RHP,Unique paying online users,High
+Physicswallah Limited,FY2024,FY,offline_student_enrolments,0.23,million,PW_RHP,Includes continuing students; not necessarily new admissions,High
+Physicswallah Limited,FY2024,FY-end,total_offline_centres,126.0,centres,PW_RHP,Company plus subsidiaries,High
+Physicswallah Limited,FY2024,FY-end,education_categories,13.0,categories,PW_RHP,Company-defined categories with collections above ₹10 Cr,High
+Physicswallah Limited,FY2025,FY,total_paid_users,4.46,million,PW_RHP,Unique online transacting users + offline student enrolments,High
+Physicswallah Limited,FY2025,FY,unique_transacting_users_online,4.13,million,PW_RHP,Unique paying online users,High
+Physicswallah Limited,FY2025,FY,offline_student_enrolments,0.33,million,PW_RHP,Includes continuing students; not necessarily new admissions,High
+Physicswallah Limited,FY2025,FY-end,total_offline_centres,198.0,centres,PW_RHP,Company plus subsidiaries,High
+Physicswallah Limited,FY2025,FY-end,education_categories,13.0,categories,PW_RHP,Company-defined categories with collections above ₹10 Cr,High
+Physicswallah Limited,FY2026,FY,total_paid_users,5.34,million,PW_AR_FY26,Unique online transacting users + offline student enrolments,High
+Physicswallah Limited,FY2026,FY,unique_transacting_users_online,4.87,million,PW_AR_FY26,Unique online learners; company-reported,High
+Physicswallah Limited,FY2026,FY,offline_student_enrolments,0.47,million,PW_AR_FY26,Offline student enrolments; company-reported,High
+Physicswallah Limited,FY2026,FY-end,total_offline_centres,353.0,centres,PW_AR_FY26,Company plus subsidiaries,High
+Physicswallah Limited,FY2026,FY-end,education_categories,16.0,categories,PW_AR_FY26,Company-defined categories; 3 new categories added during FY26,High
+Physicswallah Limited,FY2026,FY-end,app_downloads,89.4,million,PW_AR_FY26,Company-reported cumulative app downloads,High
+Physicswallah Limited,FY2026,FY,daily_active_learners,3.3,million+,PW_AR_FY26,Company-reported; daily active learners,High
+Physicswallah Limited,FY2026,FY,average_engagement_time,104.0,minutes,PW_AR_FY26,Company-reported average engagement time,High
+Aakash Educational Services Limited,AY2024,AY,student_enrolments,269175.0,students,AAK_CARE_2025,CARE says enrolments declined approximately 9% in AY24; academic year Oct-Sep,High
+Aakash Educational Services Limited,AY2025,AY-to-date at 2025-07-15,student_enrolment_growth_yoy,5.0,percent,AAK_CARE_2025,CARE says enrolments as of 15 July 2025 were approximately 5% higher than the corresponding prior-year period; not full-year count,High
+Aakash Educational Services Limited,2025-08,As of CARE report,centre_network,400.0,centres+,AAK_CARE_2025,CARE describes over 400 own and franchisee centres,High
+Aakash Educational Services Limited,2026,Corporate announcement,centre_network,415.0,centres+,AAK_2026_CENTRES,Corporate announcement says 415+ centres; date/definition should be preserved as announcement snapshot,Medium
+Aakash Educational Services Limited,2026,Corporate announcement,currently_enrolled_students,400000.0,students+,AAK_2026_CENTRES,"Corporate announcement says 400,000+ currently enrolled students; promotional/company-reported figure",Medium

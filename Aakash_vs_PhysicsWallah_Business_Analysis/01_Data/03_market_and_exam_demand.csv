@@ -1,0 +1,22 @@
+﻿market_or_exam,period,data_type,metric_name,metric_value,unit,source_id,definition_and_caveat
+NEET UG,2019,national_exam_demand,registered_candidates,1519375.0,candidates,NTA_NEET_2024,Official NTA NEET UG 2024 result statistics; annual exam registrations
+NEET UG,2020,national_exam_demand,registered_candidates,1597435.0,candidates,NTA_NEET_2024,Official NTA NEET UG 2024 result statistics
+NEET UG,2021,national_exam_demand,registered_candidates,1614777.0,candidates,NTA_NEET_2024,Official NTA NEET UG 2024 result statistics
+NEET UG,2022,national_exam_demand,registered_candidates,1872343.0,candidates,NTA_NEET_2024,Official NTA NEET UG 2024 result statistics
+NEET UG,2023,national_exam_demand,registered_candidates,2087462.0,candidates,NTA_NEET_2024,Official NTA NEET UG 2024 result statistics
+NEET UG,2024,national_exam_demand,registered_candidates,2406079.0,candidates,NTA_NEET_2024,Official NTA NEET UG 2024 result statistics
+JEE Main Paper 1,2025,national_exam_demand,unique_registered_candidates,1539848.0,candidates,NTA_JEE_2025,Unique candidates registered across January and April sessions; not sum of session registrations
+JEE Main Paper 1,2025,national_exam_demand,unique_appeared_candidates,1475103.0,candidates,NTA_JEE_2025,Unique candidates appeared across both sessions
+CUET UG,2025,national_exam_demand,unique_registered_candidates,1354699.0,candidates,NTA_CUET_2025,Official NTA figure; unique registered candidates
+CUET UG,2025,national_exam_demand,appeared_candidates,1071735.0,candidates,NTA_CUET_2025,Official NTA figure
+India UG entrance test preparation,FY2022,market_size,market_value_low,150.0,INR billion,PW_RHP_MARKET,Redseer market estimate reproduced in PW IPO document; UG entrance test prep only
+India UG entrance test preparation,FY2022,market_size,market_value_high,165.0,INR billion,PW_RHP_MARKET,Redseer market estimate reproduced in PW IPO document; UG entrance test prep only
+India UG entrance test preparation,FY2024,market_size,market_value_low,210.0,INR billion,PW_RHP_MARKET,Redseer market estimate reproduced in PW IPO document; UG entrance test prep only
+India UG entrance test preparation,FY2024,market_size,market_value_high,250.0,INR billion,PW_RHP_MARKET,Redseer market estimate reproduced in PW IPO document; UG entrance test prep only
+India UG entrance test preparation,FY2025,market_size,market_value_low,250.0,INR billion,PW_RHP_MARKET,Redseer market estimate reproduced in PW IPO document; UG entrance test prep only
+India UG entrance test preparation,FY2025,market_size,market_value_high,300.0,INR billion,PW_RHP_MARKET,Redseer market estimate reproduced in PW IPO document; UG entrance test prep only
+India UG entrance test preparation,FY2030P,market_size,market_value_low,530.0,INR billion,PW_RHP_MARKET,Redseer projection reproduced in PW IPO document; not actual result
+India UG entrance test preparation,FY2030P,market_size,market_value_high,580.0,INR billion,PW_RHP_MARKET,Redseer projection reproduced in PW IPO document; not actual result
+India test preparation market (broader definition),FY2026,market_size,market_value,14.8,USD billion,REDSEER_2026,"Redseer Aug-2026 estimate; broader test-preparation market, not directly comparable with UG-only INR series"
+India test preparation market (broader definition),FY2030P,market_size,market_value_low,23.0,USD billion,REDSEER_2026,Redseer projection; broader market definition
+India test preparation market (broader definition),FY2030P,market_size,market_value_high,26.0,USD billion,REDSEER_2026,Redseer projection; broader market definition
